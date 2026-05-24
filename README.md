@@ -14,7 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Sonu 👋  
+Computer Science student passionate about programming, web development, and building real-world projects.
 
+- 🌱 Currently learning Web Development and DSA
+- 💻 Interested in Software Development and AI
+- 🚀 Building projects to improve practical skills
+- 📚 Exploring new technologies every day
+  
 ## 💻 Tech Stack:
 ---
 <p align="left">
